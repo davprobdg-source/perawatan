@@ -131,7 +131,6 @@
         background:var(--chip-bg);color:var(--ink);border:1.5px solid var(--chip-border);
       }
       .chip[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
-      .count{font-size:.82rem;color:var(--ink-soft);margin:12px 2px 0;font-weight:600}
 
       /* ---------- Sections & cards ---------- */
       section{margin-top:26px}
@@ -239,7 +238,6 @@
           <button class="chip" type="button" data-filter="skincare" aria-pressed="false">Wajah &amp; Makeup</button>
           <button class="chip" type="button" data-filter="bodycare" aria-pressed="false">Bodycare</button>
         </div>
-        <p class="count" id="count">10 produk · diperbarui 28 Nov 2026</p>
       </div>
 
       <main id="list">
@@ -420,7 +418,6 @@
         var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
         var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
         var sections = Array.prototype.slice.call(document.querySelectorAll('[data-section]'));
-        var count = document.getElementById('count');
         var empty = document.getElementById('empty');
         var filter = 'all';
 
@@ -443,9 +440,6 @@
             sec.classList.toggle('hidden', !any);
           });
           empty.style.display = visible === 0 ? 'block' : 'none';
-          count.textContent = visible === cards.length
-            ? cards.length + ' produk · diperbarui 28 Nov 2026'
-            : 'Menampilkan ' + visible + ' dari ' + cards.length + ' produk';
         }
 
         chips.forEach(function(chip){

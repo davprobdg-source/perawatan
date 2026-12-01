@@ -6,3 +6,7 @@ keep_vars = true
 [assets]
 directory = "."
 binding = "ASSETS"
+
+[[kv_namespaces]]
+binding = "ORDERS_KV"
+id = "d591b80d549442cf9f6bd696d900f3dd"

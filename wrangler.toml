@@ -1,0 +1,8 @@
+name = "perawatan"
+main = "worker.js"
+compatibility_date = "2025-01-15"
+keep_vars = true
+
+[assets]
+directory = "."
+binding = "ASSETS"
